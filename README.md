@@ -6,7 +6,7 @@ depth, built around one invented firm. It ends with a capstone in which the lear
 to the firm's executive committee and answers the CFO's objections, followed by a fifteen-question final
 scored by competency.
 
-To take the course, open the site address shown in this repository's About panel. You can also download
+To take the course, open https://dredge000.github.io/law-firm-economics/. You can also download
 `index.html` and open it in any modern browser, including offline. Your progress is saved in your own
 browser and is not sent anywhere.
 
